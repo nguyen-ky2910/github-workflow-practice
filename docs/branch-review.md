@@ -18,3 +18,6 @@ git push -u origin docs/example
 ```
 
 On GitHub, open a pull request with `main` as the base and `docs/example` as the compare branch. Use **Files changed** to confirm the scope before merging.
+
+Confirm co-author attribution appears before merging
+Verify both avatars appear on the merged commit
